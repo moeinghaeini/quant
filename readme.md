@@ -1,23 +1,28 @@
-quant repo for my adventures
+# Quantitative Finance
 
+A personal workspace for exploring quantitative finance, market data, model development, and trading systems.
 
+## Areas of Focus
 
-Financial market data
+### Financial Market Data
 
-Stock prices, interest rates, currencies, historical data
+- Stock prices
+- Interest rates
+- Currencies
+- Historical data
 
-Data engineering
+### Data Engineering
 
-Collection, cleaning, storage and processing
+Collecting, cleaning, storing, and processing financial data.
 
-Quantitative models
+### Quantitative Models
 
-Statistics, probability, pricing and optimization
+Applying statistics, probability, pricing methods, and optimization to financial problems.
 
-Quant Development
+### Quantitative Development
 
-Implement models, build trading systems and optimize execution
+Implementing models, building trading systems, and improving execution.
 
-Trading and risk management
+### Trading and Risk Management
 
-Execute strategies, monitor portfolios and measure risk
+Executing strategies, monitoring portfolios, and measuring risk.
